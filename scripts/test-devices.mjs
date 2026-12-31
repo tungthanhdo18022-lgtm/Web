@@ -82,7 +82,7 @@ await C.signIn('u1');
 ok(!C.P.active(), 'a third device does NOT get Premium');
 ok(C.modals.length === 1 && /2 devices/.test(C.modals[0].title), 'it is shown the "Premium is on 2 devices" window');
 const row = sim.sheets.Codes.find((r) => r[0] === codeA);
-ok(row[5].split(',').length === 2 && /Chrome on Windows/.test(row[5]) && /Safari on iOS/.test(row[5]), 'the sheet lists exactly 2 devices with readable names: ' + row[5]);
+ok(row[5].split(',').length === 2 && /Windows PC/.test(row[5]) && /iPhone/.test(row[5]), 'the sheet lists exactly 2 devices with readable names: ' + row[5]);
 ok((await C.P.restore({ manual: true })).reason === 'device_limit' && !C.P.active(), 'asking again changes nothing');
 const act = await C.P.api('activate', { code: codeA, account: 'u1', email: 'u1@x.com', deviceKey: await C.dk() }).catch((e) => e);
 ok(act.code === 'device_limit', 'typing the code on a third device is refused by the server too');
@@ -108,7 +108,7 @@ const devs = await C.P.api('devices', { deviceKey: dkC, code: codeA, account: 'u
 ok(devs.devices.length === 2 && devs.max === 2, 'C can list the 2 devices');
 ok((await C.P.api('devices', { deviceKey: dkC, code: codeA, account: 'u2' }).catch((e) => e)).code === 'other_account', 'another account cannot list them');
 ok((await C.P.api('devices', { deviceKey: dkC, code: 'TUNN-AAAA-BBBB-CCCC', account: 'u1' }).catch((e) => e)).code === 'not_found', 'a made-up code lists nothing');
-const iphone = devs.devices.find((d) => /iOS/.test(d.name));
+const iphone = devs.devices.find((d) => /iPhone/.test(d.name));
 const rm = await C.P.api('removeDevice', { deviceKey: dkC, code: codeA, account: 'u1', remove: iphone.id });
 ok(rm.devices.length === 1, 'iPhone removed');
 ok((await C.P.restore({ manual: true })).restored && C.P.active(), 'C now takes the free slot');
@@ -175,6 +175,60 @@ console.log('Premium server: payments are not affected');
   const o3 = sim.post({ action: 'order', plan: '1m', account: 'u8', email: 'u8@x.com', deviceKey: dk }); sim.pay(o3.orderId);
   const s3 = sim.post({ action: 'orderStatus', orderId: o3.orderId, account: 'u8', deviceKey: dk });
   ok(s3.code === s2.code && sim.sheets.Codes.find((r) => r[0] === s2.code)[5] === before, 'a renewal extends the same code and keeps its device list');
+}
+
+console.log('Premium server 3.2: order ownership, rate limits, slot takeover, fresh reads');
+{
+  const post = (b) => sim.post(b), dk1 = await A.dk(), dk2 = await B.dk(), dk3 = await C.dk();
+  sim.clearCache();
+  // --- an order id alone gives nothing
+  const od = post({ action: 'order', plan: '1m', account: 'v1', email: 'v1@x.com', deviceKey: dk1 }); sim.pay(od.orderId);
+  const noAcc = post({ action: 'orderStatus', orderId: od.orderId, deviceKey: dk2 });
+  ok(!noAcc.ok && noAcc.error === 'sign_in' && !noAcc.code, 'orderStatus without an account is refused');
+  const wrong = post({ action: 'orderStatus', orderId: od.orderId, account: 'thief', deviceKey: dk2 });
+  ok(!wrong.ok && wrong.error === 'not_found' && !wrong.code, 'another account sees "not found", never the code');
+  const mine = post({ action: 'orderStatus', orderId: od.orderId, account: 'v1', deviceKey: dk1 });
+  ok(mine.status === 'paid' && /^TUNN-/.test(mine.code), 'the owner still gets the code');
+  // --- approved by hand, and expiry
+  const o4 = post({ action: 'order', plan: '3m', account: 'v2', deviceKey: dk1 }); const r4 = sim.sheets.Orders.find((r) => r[0] === o4.orderId);
+  ok(post({ action: 'orderStatus', orderId: o4.orderId, account: 'v2', deviceKey: dk1 }).status === 'pending', 'a new order is pending');
+  r4[7] = 'paid';
+  const h1 = post({ action: 'orderStatus', orderId: o4.orderId, account: 'v2', deviceKey: dk1 }), h2 = post({ action: 'orderStatus', orderId: o4.orderId, account: 'v2', deviceKey: dk1 });
+  ok(h1.code && h1.code === h2.code && sim.sheets.Codes.filter((r) => r[8] === o4.orderId).length === 1, 'an order approved by hand issues exactly one code');
+  const o5 = post({ action: 'order', plan: '1m', account: 'v2', deviceKey: dk1 }); sim.sheets.Orders.find((r) => r[0] === o5.orderId)[1] = new Date(Date.now() - 2 * 864e5).toISOString();
+  ok(post({ action: 'orderStatus', orderId: o5.orderId, account: 'v2', deviceKey: dk1 }).status === 'expired', 'an old unpaid order expires');
+  // --- cached row numbers never serve stale data
+  ok(post({ action: 'activate', code: mine.code, account: 'v1', deviceKey: dk1 }).ok, 'v1 activates');
+  const rows = sim.sheets.Codes; rows.splice(1, 0, rows.pop());   // the owner sorts the sheet
+  ok(post({ action: 'check', code: mine.code, account: 'v1', deviceKey: dk1 }).ok, 'still found after the sheet is re-ordered');
+  const mr = rows.find((r) => r[0] === mine.code); mr[6] = 'revoked';
+  ok(post({ action: 'check', code: mine.code, account: 'v1', deviceKey: dk1 }).error === 'revoked', 'a revoke takes effect at once');
+  mr[6] = 'active';
+  // --- same machine, new browser
+  const dev = (dk, name, fp) => post({ action: 'activate', code: mine.code, account: 'v1', deviceKey: dk, deviceName: name, deviceFp: fp });
+  mr[5] = ''; ok(dev(dk1, 'MacBook', 'aaaa1111').ok && dev(dk2, 'iPhone', 'bbbb2222').ok, 'two machines registered');
+  ok(dev(dk3, 'Windows PC', 'cccc3333').error === 'device_limit', 'a third machine is refused');
+  ok(dev(dk3, 'MacBook', 'aaaa1111').ok, 'a new browser on the MacBook takes over the MacBook slot');
+  ok(mr[5].split(',').length === 2, 'and there are still 2 slots');
+  ok(post({ action: 'check', code: mine.code, account: 'v1', deviceKey: dk1 }).error === 'device_removed', 'the old key is cut off');
+  ok(dev(dk1, 'MacBook', 'aaaa1111').ok && dev(dk3, 'MacBook', 'aaaa1111').ok, 'takeovers 2 and 3');
+  ok(dev(dk1, 'MacBook', 'aaaa1111').error === 'device_limit', 'a 4th takeover within 30 days is refused, so it cannot be used to share');
+  ok(dev(dk1, 'MacBook', '~,evil').error === 'device_limit', 'a malformed fingerprint matches nothing');
+  // --- rate limits
+  sim.clearCache();
+  let lim = null, n = 0; for (; n < 40 && lim !== 'rate_limited'; n++) lim = post({ action: 'activate', code: 'TUNN-AAAA-BBBB-CC' + (10 + n), account: 'g1', deviceKey: dk2 }).error;
+  ok(n === 16, 'guessing codes stops after 15 tries (' + n + ')');
+  ok(sim.sheets.Log.filter((r) => r[1] === 'rate_limited' && /^activate/.test(r[2])).length <= 2, 'a flood writes one log line, not one per request');
+  sim.clearCache();
+  let bad = 0; for (let i = 0; i < 300; i++) if (post({ action: 'orderStatus', orderId: od.orderId, account: 'v1', deviceKey: dk1 }).status !== 'paid') bad++;
+  ok(bad === 0, '10 minutes of polling every 2 s (old cached pages) is still allowed');
+  const logs = sim.sheets.Log.length; for (let i = 0; i < 20; i++) sim.post({ content: 'x' }, { hook: 'wrong' });
+  ok(sim.sheets.Log.length - logs === 1, 'wrong webhook tokens cannot fill the Log sheet');
+  ok(post({ action: 'nope', deviceKey: dk1 }).error === 'bad_request' && post({ action: 'order', junk: 'x'.repeat(30000) }).error === 'bad_request', 'unknown actions and oversized bodies are refused');
+  // --- unbiased ids
+  const cnt = {}; const N = 62000; for (const ch of sim.ctx.randomId(N)) cnt[ch] = (cnt[ch] || 0) + 1;
+  const chi = Object.values(cnt).reduce((s, x) => s + (x - N / 31) ** 2 / (N / 31), 0);
+  ok(Object.keys(cnt).length === 31 && chi < 70, 'letters are evenly distributed (chi2 ' + chi.toFixed(1) + ', 30 df)');
 }
 
 console.log('\n' + pass + ' passed, ' + fail + ' failed');

@@ -34,7 +34,7 @@
       var done = false, timer = null;
       function fin() { if (!done) { done = true; if (timer) clearTimeout(timer); resolve(); } }
       var l = doc.createElement('link');
-      l.rel = 'stylesheet'; l.href = 'assets/css/exam.css?v=3.0.18-tables';
+      l.rel = 'stylesheet'; l.href = 'assets/css/exam.css?v=3.2.1';
       l.onload = fin; l.onerror = fin;
       timer = setTimeout(fin, 3000);
       doc.head.appendChild(l);
@@ -493,6 +493,7 @@
       }
       var sc = main.querySelector('.ex-right, .ex-single');
       if (sc) sc.scrollTop = 0;
+      if (res.entry && res.entry.premium && global.Premium) main.insertAdjacentHTML('beforeend', global.Premium.watermarkHtml());
     }
 
     /* ---- question navigator: paged grid + in-place updates (perf fix

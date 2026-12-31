@@ -18,9 +18,9 @@
  *   works on at most 2 devices — enforced by the server; a third device is told so and can free a
  *   slot ("Your devices"). No extra Google permission is needed on the Apps Script side.
  * - A "device" is the PHYSICAL device, not the browser: the page sends a friendly device name
- *   (MacBook / iPhone / Android …) and a hardware fingerprint (OS + screen + CPU cores + touch),
- *   and the server recognises the same machine behind a new browser/profile (or cleared site
- *   data) and re-binds it to the same slot instead of consuming another one. "Your devices"
+ *   (MacBook / iPhone / Android …) and a hardware fingerprint (OS + screen size + touch). When both
+ *   slots are taken, the server (3.2.0+) recognises the same machine behind a new browser/profile
+ *   (or cleared site data) and moves its slot to the new key, a few times per 30 days. "Your devices"
  *   shows the device name, never a key id.
  */
 (function (global) {
@@ -49,8 +49,9 @@
   }
 
   /* Fingerprint of the PHYSICAL device (the same in every browser on
-     the same machine): OS + screen size/depth + CPU cores + touch
-     points. The server uses it to recognise the same device behind a
+     the same machine): OS + screen size + touch points. CPU cores and
+     colour depth are left out on purpose: Safari and Chrome report
+     different values on the same Mac. The server uses it to recognise the same device behind a
      new browser/profile (or cleared site data) so it does NOT consume
      a second slot. A plain string hash is enough — this is an identity
      hint, not a secret; the RSA key pair remains the proof of device. */
@@ -59,7 +60,8 @@
       var nav = global.navigator || {}, scr = global.screen || {};
       var ua = nav.userAgent || '';
       var os = /iPhone|iPad|iPod/.test(ua) ? 'iOS' : /Android/.test(ua) ? 'Android' : /Windows/.test(ua) ? 'Windows' : /Mac OS X|Macintosh/.test(ua) ? 'macOS' : /CrOS/.test(ua) ? 'ChromeOS' : /Linux/.test(ua) ? 'Linux' : 'other';
-      var s = [os, scr.width || 0, scr.height || 0, scr.colorDepth || 0, nav.hardwareConcurrency || 0, nav.maxTouchPoints || 0].join('|');
+      var w = scr.width || 0, h = scr.height || 0;   // min/max: turning a phone must not change it
+      var s = [os, Math.min(w, h), Math.max(w, h), nav.maxTouchPoints ? 1 : 0].join('|');
       var h1 = 5381, h2 = 5381, i;
       for (i = 0; i < s.length; i++) { h1 = ((h1 << 5) + h1 + s.charCodeAt(i)) | 0; h2 = ((h2 << 5) + h2 + s.charCodeAt(s.length - 1 - i)) | 0; }
       return ((h1 >>> 0).toString(16) + (h2 >>> 0).toString(16));
@@ -95,6 +97,7 @@
     sign_in: 'Sign in first.',
     bad_device: 'This browser could not prove its device key. Reload and try again.',
     bad_plan: 'Unknown plan.',
+    rate_limited: 'Too many requests. Please wait a few minutes and try again.',
     not_premium: 'This test is not Premium.',
     server_key: 'The server is missing its private key (PRIVATE_KEY_JWK).'
   };
@@ -654,7 +657,7 @@
               '<p class="muted small">It usually takes a few seconds to a minute after the money arrives.</p></div>';
           }
           function startPoll(o) {
-            var tries = 0, u = global.Auth.user();
+            var tries = 0, u = global.Auth.user(), pollSeconds = CFG.orderPollSeconds || 5;
             poll = setInterval(function () {
               if (!document.body.contains(root)) { clearInterval(poll); return; }
               tries++;
@@ -698,12 +701,24 @@
                   root.querySelector('.pay-wait').textContent = 'This order expired. Close this window and start again.';
                 }
               }).catch(function () { /* keep polling */ });
-              if (tries > 900) clearInterval(poll); // ~30 min at 2s
-            }, (CFG.orderPollSeconds || 5) * 1000);
+              if (tries * pollSeconds > 1800) clearInterval(poll); // 30 min
+            }, pollSeconds * 1000);
           }
           show('plan');
         }
       }).then(function () { if (poll) clearInterval(poll); });
+    },
+
+    /* Watermark over Premium questions: the signed-in email + account id + time, tiled and faint.
+       It cannot stop a screenshot, but a leaked one says whose account it came from. */
+    watermarkHtml: function () {
+      var u = global.Auth && global.Auth.user();
+      if (!u) return '';
+      var t = new Date(), two = function (n) { return (n < 10 ? '0' : '') + n; };
+      var line = U.esc((u.email || u.name || '') + ' · ' + String(u.uid).slice(0, 8) + ' · ' + t.getFullYear() + '-' + two(t.getMonth() + 1) + '-' + two(t.getDate()) + ' ' + two(t.getHours()) + ':' + two(t.getMinutes()));
+      var h = '';
+      for (var i = 0; i < 40; i++) h += '<span>' + line + '</span>';
+      return '<div class="pr-wm" aria-hidden="true">' + h + '</div>';
     },
 
     /* Delegated clicks for every Premium button on the page. */

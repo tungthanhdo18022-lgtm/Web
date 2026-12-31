@@ -30,7 +30,9 @@ export function createSim({ privateJwk, state } = {}) {
     return {
       appendRow: (r) => { rows.push(r.map((x) => (x instanceof Date ? x.toISOString() : x))); },
       getDataRange: () => ({ getValues: () => rows.map((r) => r.slice()) }),
-      getRange: (r, c, nr, nc) => ({
+      getLastRow: () => rows.length,
+      getRange: (r, c, nr = 1, nc = 1) => ({
+        getValues: () => Array.from({ length: nr }, (_, i) => Array.from({ length: nc }, (_, j) => (rows[r - 1 + i] || [])[c - 1 + j] ?? '')),
         setValue: (v) => { while (rows.length < r) rows.push([]); rows[r - 1][c - 1] = v instanceof Date ? v.toISOString() : v; },
         setValues: (vals) => { vals.forEach((row, i) => row.forEach((v, j) => { rows[r - 1 + i][c - 1 + j] = v instanceof Date ? v.toISOString() : v; })); }
       }),
@@ -45,13 +47,14 @@ export function createSim({ privateJwk, state } = {}) {
         getSheetByName: (n) => (sheets[n] ? makeSheet(n) : null),
         insertSheet: (n) => { sheets[n] = []; return makeSheet(n); }
       }),
+      flush() {},
       getUi: () => { throw new Error('no UI in simulator'); }
     },
     PropertiesService: { getScriptProperties: () => ({ getProperty: (k) => (k in props ? props[k] : null), setProperty: (k, v) => { props[k] = v; } }) },
     ContentService: { MimeType: { JSON: 'json' }, createTextOutput: (s) => ({ content: s, setMimeType() { return this; } }) },
     LockService: { getScriptLock: () => ({ waitLock() {}, releaseLock() {} }) },
     HtmlService: {},
-    CacheService: { getScriptCache: () => ({ get: (k) => (k in cacheStore ? cacheStore[k] : null), put: (k, v) => { cacheStore[k] = v; } }) },
+    CacheService: { getScriptCache: () => ({ get: (k) => (k in cacheStore ? cacheStore[k] : null), put: (k, v) => { cacheStore[k] = v; }, remove: (k) => { delete cacheStore[k]; } }) },
     UrlFetchApp: {
       // Stands in for Google's accounts:lookup: answers for the tokens made by sim.token()
       fetch: (url, opts) => {
@@ -76,6 +79,8 @@ export function createSim({ privateJwk, state } = {}) {
 
   return {
     sheets, props, ctx,
+    /* Forget rate-limit counters and cached rows (as if the time window had passed). */
+    clearCache() { for (const k of Object.keys(cacheStore)) delete cacheStore[k]; },
     /* A fake (but long enough) Firebase ID token for an account. */
     token(uid, email) { const t = 'sim.' + uid + '.' + crypto.randomBytes(60).toString('hex'); tokens[t] = { uid, email: email || uid + '@example.com' }; return t; },
     post(body, parameter = {}) {

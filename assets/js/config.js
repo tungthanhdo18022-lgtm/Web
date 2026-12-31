@@ -69,7 +69,7 @@
         account: '180228822828',
         accountName: 'DO DANH THANH TUNG'
       },
-      orderPollSeconds: 2
+      orderPollSeconds: 4
     },
 
     // ---- Topic Tests ----------------------------------------------------------

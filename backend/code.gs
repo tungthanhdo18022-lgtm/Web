@@ -2,7 +2,7 @@
  * tunn.sat Premium server — Google Apps Script web app bound to a Google Sheet.
  *
  * Sheets (created by menu "tunn.sat Premium → Set up sheets"):
- *   Codes : CODE | PLAN | EXPIRES | ACCOUNT | EMAIL | DEVICES | STATUS | CREATED | ORDER | NOTE | REMOVALS
+ *   Codes : CODE | PLAN | EXPIRES | ACCOUNT | EMAIL | DEVICES | STATUS | CREATED | ORDER | NOTE | REMOVALS | REBINDS
  *   Orders: ORDER | CREATED | ACCOUNT | EMAIL | PLAN | AMOUNT | CONTENT | STATUS | CODE | PAID_AT | TXN
  *   Log   : TIME | EVENT | DETAIL
  *
@@ -20,20 +20,31 @@
  *   check    {code, account, deviceKey}                 -> {expires, plan}
  *   key      {code, account, deviceKey, id, wk}         -> {wrapped: true, key}
  *   order    {plan, account, email, deviceKey}          -> {orderId, amount, content, bank}
- *   orderStatus {orderId, account}                      -> {status, code?}
+ *   orderStatus {orderId, account, deviceKey}           -> {status, code?}   (account is required and must own the order)
  *   devices  {code, account, deviceKey}                 -> {max, devices:[{id,name,seen,current}], removalsLeft}
  *   removeDevice {code, account, deviceKey, remove}     -> same as devices
  * Another device of the same account: the page reads the account's code from the student's own Firestore profile
  * (readable only by that student) and calls `activate` with it. This script needs no extra Google permission.
  *   update   {}                                         -> {version}
  * A code works on at most MAX_DEVICES (2) devices, enforced here (never by the page).
- * Errors: {ok:false, error: not_found|revoked|expired|device_limit|device_removed|remove_limit|other_account|sign_in|bad_device|bad_plan|server_key|bad_request}
+ * Errors: {ok:false, error: not_found|revoked|expired|device_limit|device_removed|remove_limit|other_account|sign_in|bad_device|bad_plan|server_key|bad_request|rate_limited}
+ * Every action is rate limited (LIMITS). Apps Script never sees the caller's IP and cannot answer HTTP 429, so the
+ * counters are per device key / account and the reply is {ok:false, error:'rate_limited'}.
+ * The page also sends deviceFp, a hint of the physical machine. When both slots are taken and the new browser runs on a
+ * machine that already holds one, it REPLACES that slot (never adds one), at most REBINDS_PER_30_DAYS times.
  * SePay webhook: POST /exec?hook=<HOOK_TOKEN> with SePay's JSON payload.
  */
 
-var VERSION = '3.1.0';
+var VERSION = '3.2.0';
 var MAX_DEVICES = 2;              // one code = at most 2 devices. A constant on purpose: it cannot be raised by editing a sheet or a property.
 var REMOVALS_PER_30_DAYS = 3;     // how often a code may free a device slot itself (more: ask the owner → menu "Reset thiết bị")
+var REBINDS_PER_30_DAYS = 3;      // how often a new browser on an already registered machine may take over that machine's slot
+var MAX_BODY = 20000;             // characters; a real request is under 3 KB
+// [max requests, window in seconds] per device key; order / key / activate are also counted per account.
+var LIMITS = {
+  activate: [15, 600], check: [60, 600], devices: [40, 600], removeDevice: [15, 600],
+  key: [300, 3600], order: [10, 3600], orderStatus: [400, 600]
+};
 var CODE_ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 var ORDER_TTL_MINUTES = 24 * 60; // pending orders expire after a day (a late payment is still accepted by the webhook)
 
@@ -46,7 +57,8 @@ function doGet(e) {
 function doPost(e) {
   var params = (e && e.parameter) || {};
   var body = {};
-  try { body = JSON.parse((e && e.postData && e.postData.contents) || '{}'); } catch (x) { body = {}; }
+  if (e && e.postData && String(e.postData.contents || '').length > MAX_BODY) return json({ ok: false, error: 'bad_request', message: 'Request too large.' });
+  try { body = JSON.parse((e && e.postData && e.postData.contents) || '{}') || {}; } catch (x) { body = {}; }
   if (params.hook != null) return webhook(params.hook, body);
   try {
     var out = route(body);
@@ -62,8 +74,11 @@ function doPost(e) {
 function route(b) {
   var action = String(b.action || '');
   if (action === 'update') return { version: VERSION };
+  if (!LIMITS.hasOwnProperty(action)) fail('bad_request', 'Unknown action.');
   if (!b.deviceKey) fail('bad_device', 'Missing device key.');
   var dev = deviceIdOf(b.deviceKey); // validates the SPKI
+  rateLimit(action, 'd', dev);
+  if (b.account && (action === 'order' || action === 'key' || action === 'activate')) rateLimit(action, 'a', String(b.account));
   switch (action) {
     case 'activate': return withLock(function () { return activate(b, dev); });
     case 'devices': return listDevices(b, dev);
@@ -71,10 +86,48 @@ function route(b) {
     case 'check': return withLock(function () { return check(b, dev); });
     case 'key': return testKey(b, dev);
     case 'order': return withLock(function () { return createOrder(b); });
-    case 'orderStatus': return withLock(function () { return orderStatus(b); });
+    case 'orderStatus': return orderStatus(b);   // locks only when it has to write
   }
   fail('bad_request', 'Unknown action.');
 }
+
+/* ---------------------------------------------------------------- rate limit + row cache */
+
+function cache() { return CacheService.getScriptCache(); }
+function cacheId(prefix, s) { return prefix + b64url(sha256(strBytes(String(s)))).slice(0, 32); }
+
+/* Fixed-window counter. Runs before any sheet or RSA work, so a flood costs as little as possible. */
+function rateLimit(action, kind, who) {
+  var lim = LIMITS[action], c = cache();
+  var k = 'rl:' + action + ':' + Math.floor(Date.now() / 1000 / lim[1]) + ':' + cacheId(kind, who);
+  var n = (+c.get(k) || 0) + 1;
+  c.put(k, String(n), lim[1]);
+  if (n === lim[0] + 1) log('rate_limited', action + ' ' + who);   // one log line per window, not one per request
+  if (n > lim[0]) fail('rate_limited', 'Too many requests. Please wait a few minutes and try again.');
+}
+
+/* Find the row whose first column matches. Only the row NUMBER is cached; the row itself is always read fresh and
+   checked, so a revoked code, a new expiry or a sorted sheet takes effect at once. Unknown ids are remembered for
+   60 s, so guessing does not scan the sheet every time. */
+function findRow(name, id, norm) {
+  if (!id) return null;
+  var sh = sheet(name), width = HEADERS[name].length, last = sh.getLastRow(), c = cache(), k = cacheId('row:' + name + ':', id);
+  var hit = c.get(k);
+  if (hit === 'none') return null;
+  if (hit && +hit >= 2 && +hit <= last) {
+    var v = sh.getRange(+hit, 1, 1, width).getValues()[0];
+    if (norm(v[0]) === id) return { row: +hit, values: v };
+  }
+  var ids = last > 1 ? sh.getRange(2, 1, last - 1, 1).getValues() : [];
+  for (var i = 0; i < ids.length; i++) {
+    if (norm(ids[i][0]) !== id) continue;
+    c.put(k, String(i + 2), 21600);
+    return { row: i + 2, values: sh.getRange(i + 2, 1, 1, width).getValues()[0] };
+  }
+  c.put(k, 'none', 60);
+  return null;
+}
+function forgetRow(name, id) { cache().remove(cacheId('row:' + name + ':', id)); }
 
 /* ---------------------------------------------------------------- codes */
 
@@ -85,23 +138,24 @@ function normCode(c) {
   return 'TUNN-' + s.slice(0, 4) + '-' + s.slice(4, 8) + '-' + s.slice(8, 12);
 }
 
-function findCode(code) {
-  var sh = sheet('Codes'), data = sh.getDataRange().getValues();
-  for (var i = 1; i < data.length; i++) {
-    if (normCode(data[i][0]) === code) return { row: i + 1, values: data[i] };
-  }
-  return null;
-}
+function findCode(code) { return findRow('Codes', code, normCode); }
 
-/* ---- device registry. Cell DEVICES = "id~name~lastSeenMs,id~name~lastSeenMs" (old cells hold bare ids). */
+/* ---- device registry. Cell DEVICES = "id~name~lastSeenMs~fp,…" (old cells: no fp, or bare ids). */
 function cleanName(s) { return String(s || '').replace(/[,~|\r\n]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 40); }
+function cleanFp(s) { s = String(s || '').toLowerCase(); return /^[0-9a-f]{4,32}$/.test(s) ? s : ''; }
+/* The slot already held by this physical machine (same fingerprint AND same device name), oldest use first. */
+function sameMachine(list, fp, name) {
+  var best = -1;
+  if (fp && name) for (var i = 0; i < list.length; i++) if (list[i].fp === fp && list[i].name === name && (best < 0 || list[i].seen < list[best].seen)) best = i;
+  return best;
+}
 function parseDevices(cell) {
   return String(cell || '').split(',').map(function (t) { return t.trim(); }).filter(String).map(function (t) {
     var p = t.split('~');
-    return { id: p[0], name: p[1] || '', seen: +p[2] || 0 };
+    return { id: p[0], name: p[1] || '', seen: +p[2] || 0, fp: cleanFp(p[3]) };
   });
 }
-function serializeDevices(list) { return list.map(function (d) { return d.id + '~' + cleanName(d.name) + '~' + (d.seen || 0); }).join(','); }
+function serializeDevices(list) { return list.map(function (d) { return d.id + '~' + cleanName(d.name) + '~' + (d.seen || 0) + (d.fp ? '~' + d.fp : ''); }).join(','); }
 function deviceIndex(list, id) { for (var i = 0; i < list.length; i++) if (list[i].id === id) return i; return -1; }
 
 /* Validates code + account + device.
@@ -122,14 +176,23 @@ function license(b, dev, mode) {
   var owner = String(v[3] || '');
   if (owner && owner !== String(b.account)) fail('other_account', 'This code belongs to another account.');
   var devices = parseDevices(v[5]);
-  var i = deviceIndex(devices, dev), name = cleanName(b.deviceName), now = Date.now();
+  var i = deviceIndex(devices, dev), name = cleanName(b.deviceName), fp = cleanFp(b.deviceFp), now = Date.now();
   if (i < 0) {
     if (mode !== 'bind') fail('device_removed', 'This device is no longer registered for your Premium.');
-    if (devices.length >= MAX_DEVICES) fail('device_limit', 'This code is already used on ' + MAX_DEVICES + ' devices.');
-    devices.push({ id: dev, name: name, seen: now });
+    if (devices.length >= MAX_DEVICES) {
+      var same = sameMachine(devices, fp, name), rebinds = recentRemovals(v[11]);
+      if (same < 0 || rebinds.length >= REBINDS_PER_30_DAYS) fail('device_limit', 'This code is already used on ' + MAX_DEVICES + ' devices.');
+      log('rebind', code + ' ' + devices[same].id + ' -> ' + dev + ' ' + name);
+      devices.splice(same, 1);
+      rebinds.push(now);
+      sh.getRange(1, 12).setValue('REBINDS');
+      sh.getRange(rec.row, 12).setValue(rebinds.join(','));
+    }
+    devices.push({ id: dev, name: name, seen: now, fp: fp });
     sh.getRange(rec.row, 6).setValue(serializeDevices(devices));
-  } else if (mode === 'bind' || (mode === 'touch' && now - devices[i].seen > 6 * 3600e3)) {
+  } else if (mode === 'bind' || (mode === 'touch' && (now - devices[i].seen > 6 * 3600e3 || (fp && !devices[i].fp)))) {
     if (name) devices[i].name = name;
+    if (fp) devices[i].fp = fp;
     devices[i].seen = now;
     sh.getRange(rec.row, 6).setValue(serializeDevices(devices));
   }
@@ -215,9 +278,7 @@ function testKey(b, dev) {
 }
 
 function newCode() {
-  var s = '';
-  var r = randomBytes(12);
-  for (var i = 0; i < 12; i++) s += CODE_ALPHABET.charAt(r[i] % CODE_ALPHABET.length);
+  var s = randomId(12);
   return 'TUNN-' + s.slice(0, 4) + '-' + s.slice(4, 8) + '-' + s.slice(8, 12);
 }
 
@@ -240,6 +301,7 @@ function issueCodeForOrder(order) {
   }
   var code = newCode();
   sh.appendRow([code, order.plan, addMonths(new Date(), p.months), order.account || '', order.email || '', '', 'active', new Date(), order.id, 'auto (payment)']);
+  forgetRow('Codes', code);
   return code;
 }
 
@@ -259,6 +321,7 @@ function createOrder(b) {
   var id, tries = 0;
   do { id = randomId(8); tries++; } while (findOrder(id) && tries < 5);
   var content = 'TUNN' + id;
+  forgetRow('Orders', id);
   sh.appendRow([id, new Date(), String(b.account), String(b.email || ''), b.plan, p.price, content, 'pending', '', '', '']);
   log('order', id + ' ' + b.plan + ' ' + (b.email || b.account));
   var bank = {};
@@ -266,41 +329,48 @@ function createOrder(b) {
   return { orderId: id, amount: p.price, content: content, bank: bank.account ? bank : null };
 }
 
-function findOrder(id) {
-  var sh = sheet('Orders'), data = sh.getDataRange().getValues();
-  for (var i = 1; i < data.length; i++) if (String(data[i][0]) === String(id)) return { row: i + 1, values: data[i] };
-  return null;
+function normOrder(x) { return String(x || '').toUpperCase(); }
+function findOrder(id) { return findRow('Orders', normOrder(id).slice(0, 40), normOrder); }
+
+/* The order, only for the account that created it. An order id alone (a screenshot of the transfer note) shows nothing:
+   someone else's order looks exactly like one that does not exist. */
+function ownedOrder(b) {
+  if (!b.account) fail('sign_in', 'Sign in first.');
+  var rec = findOrder(b.orderId);
+  if (!rec || !rec.values[2] || String(rec.values[2]) !== String(b.account)) fail('not_found', 'Order not found.');
+  return rec;
+}
+function orderState(v) {
+  var status = String(v[7] || 'pending').toLowerCase();
+  var created = v[1] ? new Date(v[1]) : new Date();
+  if (status === 'pending' && Date.now() - created.getTime() > ORDER_TTL_MINUTES * 60000) return 'expire';
+  if (status === 'paid' && !v[8]) return 'issue';   // approved by hand in the sheet: no code yet
+  return status;
 }
 
 function orderStatus(b) {
-  var rec = findOrder(b.orderId);
-  if (!rec) fail('not_found', 'Order not found.');
-  var v = rec.values, sh = sheet('Orders');
-  if (b.account && String(v[2]) !== String(b.account)) fail('other_account', 'This order belongs to another account.');
-  var status = String(v[7] || 'pending').toLowerCase();
-  if (status === 'paid') {
-    var code = String(v[8] || '');
-    if (!code) { // approved by hand in the sheet
-      code = issueCodeForOrder({ id: v[0], plan: v[4], account: v[2], email: v[3] });
+  var v = ownedOrder(b).values, st = orderState(v);
+  if (st === 'paid') return { status: 'paid', code: String(v[8]) };
+  if (st !== 'expire' && st !== 'issue') return { status: st };
+  return withLock(function () {        // something to write: look again, now alone
+    var rec = ownedOrder(b), v = rec.values, st = orderState(v), sh = sheet('Orders');
+    if (st === 'expire') { sh.getRange(rec.row, 8).setValue('expired'); return { status: 'expired' }; }
+    if (st === 'issue') {
+      var code = issueCodeForOrder({ id: v[0], plan: v[4], account: v[2], email: v[3] });
       sh.getRange(rec.row, 9).setValue(code);
       if (!v[9]) sh.getRange(rec.row, 10).setValue(new Date());
       log('paid (manual)', v[0] + ' -> ' + code);
+      return { status: 'paid', code: code };
     }
-    return { status: 'paid', code: code };
-  }
-  var created = v[1] ? new Date(v[1]) : new Date();
-  if (status === 'pending' && Date.now() - created.getTime() > ORDER_TTL_MINUTES * 60000) {
-    sh.getRange(rec.row, 8).setValue('expired');
-    return { status: 'expired' };
-  }
-  return { status: status };
+    return st === 'paid' ? { status: 'paid', code: String(v[8]) } : { status: st };
+  });
 }
 
 /* SePay → /exec?hook=TOKEN. Matches the transfer note (TUNNxxxxxxxx) + amount. */
 function webhook(token, p) {
   var want = prop('HOOK_TOKEN');
   if (!want || String(token) !== String(want)) {
-    log('webhook', 'refused (wrong or missing token)');
+    if (!cache().get('hook:refused')) { cache().put('hook:refused', '1', 600); log('webhook', 'refused (wrong or missing token)'); }   // at most one line per 10 min
     return json({ success: false });
   }
   return withLock(function () {
@@ -394,7 +464,7 @@ function menuPrivateKey() {
 /* ---------------------------------------------------------------- helpers */
 
 var HEADERS = {
-  Codes: ['CODE', 'PLAN', 'EXPIRES', 'ACCOUNT', 'EMAIL', 'DEVICES', 'STATUS', 'CREATED', 'ORDER', 'NOTE', 'REMOVALS'],
+  Codes: ['CODE', 'PLAN', 'EXPIRES', 'ACCOUNT', 'EMAIL', 'DEVICES', 'STATUS', 'CREATED', 'ORDER', 'NOTE', 'REMOVALS', 'REBINDS'],
   Orders: ['ORDER', 'CREATED', 'ACCOUNT', 'EMAIL', 'PLAN', 'AMOUNT', 'CONTENT', 'STATUS', 'CODE', 'PAID_AT', 'TXN'],
   Log: ['TIME', 'EVENT', 'DETAIL']
 };
@@ -412,11 +482,15 @@ function fail(code, message) { var e = new Error(message); e.apiError = code; th
 function withLock(fn) {
   var lock = LockService.getScriptLock();
   lock.waitLock(20000);
-  try { return fn(); } finally { lock.releaseLock(); }
+  try { return fn(); } finally { try { SpreadsheetApp.flush(); } catch (x) { /* keep the result */ } lock.releaseLock(); }
 }
+/* Rejection sampling: 256 is not a multiple of 31, so bytes 248-255 are thrown away to keep every letter equally likely. */
 function randomId(n) {
-  var r = randomBytes(n), s = '';
-  for (var i = 0; i < n; i++) s += CODE_ALPHABET.charAt(r[i] % CODE_ALPHABET.length);
+  var len = CODE_ALPHABET.length, max = 256 - (256 % len), s = '';
+  while (s.length < n) {
+    var r = randomBytes(n);
+    for (var i = 0; i < r.length && s.length < n; i++) if (r[i] < max) s += CODE_ALPHABET.charAt(r[i] % len);
+  }
   return s;
 }
 function randomBytes(n) {

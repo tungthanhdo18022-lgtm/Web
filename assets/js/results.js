@@ -52,7 +52,8 @@
     }
     return '<article class="rev-item" id="rv-' + idx + '" data-state="' + (!it.answered ? 'skip' : it.ok ? 'ok' : 'bad') + '">' + head +
       '<div class="rev-body wm">' + body + '</div>' + ans +
-      (q.explanation ? '<div class="rev-expl"><h5>Explanation</h5>' + Rich.html(q.explanation) + '</div>' : '') + '</article>';
+      (q.explanation ? '<div class="rev-expl"><h5>Explanation</h5>' + Rich.html(q.explanation) + '</div>' : '') +
+      (res.entry && res.entry.premium && global.Premium ? global.Premium.watermarkHtml() : '') + '</article>';
   }
 
   Views.result = function (root, params) {

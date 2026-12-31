@@ -2,6 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- GitHub Pages ignores _headers, so the policy lives here. No 'unsafe-inline' for scripts: injected
+     HTML (onerror=…, <script>) cannot run. 'unsafe-eval' and blob: workers are needed by Desmos.
+     A new outside service must be added here or the browser blocks it. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-eval' https://www.gstatic.com/firebasejs/ https://apis.google.com https://www.desmos.com; style-src 'self' 'unsafe-inline' https://www.desmos.com; font-src 'self' data: https://www.desmos.com; img-src 'self' data: blob: https:; media-src 'self' data: blob: https://www.desmos.com; worker-src 'self' blob:; connect-src 'self' https://*.googleapis.com https://apis.google.com https://script.google.com https://script.googleusercontent.com https://api.github.com https://www.desmos.com; frame-src https://tunnsat-5fede.firebaseapp.com https://apis.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>tunn.sat — Bluebook-style Digital SAT practice</title>
 <meta name="description" content="tunn.sat: free Bluebook-style Digital SAT practice tests with Desmos, a reference sheet, timing and instant scoring. Real monthly tests, topic drills, Elite and Advanced Math.">
@@ -59,7 +64,7 @@
      script on every page, but math only renders inside the exam/review views.
      It now loads on demand via Latex.ensure() (latex.js), warmed in the
      background from boot. -->
-<script src="assets/js/config.js?v=3.2.2"></script>
+<script src="assets/js/config.js?v=3.2.3"></script>
 <script src="assets/js/util.js?v=3.2.0-ui"></script>
 <script src="assets/js/taxonomy.js?v=3.0.14"></script>
 <script src="assets/js/latex.js?v=3.0.21"></script>
@@ -70,16 +75,16 @@
 <script src="assets/js/streak.js?v=3.0.1"></script>
 <script src="assets/js/auth.js?v=3.1.0"></script>
 <script src="assets/js/sync.js?v=3.1.0"></script>
-<script src="assets/js/premium.js?v=3.2.6"></script>
+<script src="assets/js/premium.js?v=3.2.7"></script>
 <script src="assets/js/views/common.js?v=3.2.4"></script>
 <script src="assets/js/views/home.js?v=3.2.0-ui"></script>
 <script src="assets/js/views/sections.js?v=3.2.6"></script>
 <script src="assets/js/views/topicmap.js?v=3.2.4"></script>
 <script src="assets/js/views/intro.js?v=3.2.4"></script>
-<script src="assets/js/views/exam.js?v=3.2.0-ui"></script>
-<script src="assets/js/results.js?v=3.1.5-tables"></script>
+<script src="assets/js/views/exam.js?v=3.2.1"></script>
+<script src="assets/js/results.js?v=3.1.6"></script>
 <script src="assets/js/views/help.js?v=3.2.6"></script>
-<script src="assets/js/views/admin.js?v=3.2.6"></script>
-<script src="assets/js/app.js?v=3.2.6"></script>
+<script src="assets/js/views/admin.js?v=3.2.7"></script>
+<script src="assets/js/app.js?v=3.2.7"></script>
 </body>
 </html>

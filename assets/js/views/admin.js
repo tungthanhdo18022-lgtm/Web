@@ -9,6 +9,13 @@
   var Views = global.Views = global.Views || {};
   var CFG = global.APP_CONFIG || {};
   var GH_KEY = 'tunn.gh.token';
+  /* The token can push to the whole site: sessionStorage (this tab only), never localStorage. */
+  var ghToken = {
+    get: function () { try { return global.sessionStorage.getItem(GH_KEY) || ''; } catch (e) { return ''; } },
+    set: function (v) { try { global.sessionStorage.setItem(GH_KEY, v); } catch (e) { /* blocked */ } },
+    del: function () { try { global.sessionStorage.removeItem(GH_KEY); } catch (e) { /* blocked */ } }
+  };
+  U.lsDel(GH_KEY);   // tokens saved by older versions
 
   /* ---------------------------------------------------------------- zip (stored) */
   var CRC = (function () { var t = []; for (var n = 0; n < 256; n++) { var c = n; for (var k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
@@ -42,9 +49,16 @@
     }).then(parseManifest);
   }
   function parseManifest(text) {
-    var list = null;
-    /* eslint-disable no-new-func */
-    new Function('SATLibrary', text)({ manifest: function (l) { list = l; } });
+    /* Read as data, never executed: [{ key: 'value', … }, …] with single-quoted strings. */
+    var list = null, m = /SATLibrary\.manifest\(\s*(\[[\s\S]*\])\s*\)\s*;/.exec(text);
+    if (m) {
+      var json = m[1].replace(/'((?:[^'\\]|\\.)*)'|"(?:[^"\\]|\\.)*"|\/\*[\s\S]*?\*\/|\/\/[^\n]*|([A-Za-z_$][\w$]*)(?=\s*:)|,(?=\s*[\]}])/g, function (all, str, key) {
+        if (str != null) return JSON.stringify(str.replace(/\\(.)/g, '$1'));
+        if (key) return '"' + key + '"';
+        return all.charAt(0) === '"' ? all : '';
+      });
+      try { list = JSON.parse(json); } catch (e) { list = null; }
+    }
     if (!Array.isArray(list)) throw new Error('tests/manifest.js is broken (no SATLibrary.manifest([...]) call).');
     return list;
   }
@@ -119,7 +133,7 @@
 
   /* ---------------------------------------------------------------- GitHub */
   function gh(path, opts) {
-    var token = U.lsGet(GH_KEY, '');
+    var token = ghToken.get();
     var g = CFG.github || {};
     return fetch('https://api.github.com/repos/' + g.owner + '/' + g.repo + '/contents/' + path.split('/').map(encodeURIComponent).join('/') + (opts && opts.method ? '' : '?ref=' + (g.branch || 'main')), {
       method: (opts && opts.method) || 'GET',
@@ -170,7 +184,22 @@
     if (p == null || !isFinite(p)) return '<span class="muted">—</span>';
     return '<span class="pill ' + (p >= 80 ? 'is-good' : p >= 50 ? 'is-mid' : 'is-bad') + '">' + Math.round(p) + '%</span>';
   }
-  function jparse(t) { try { return JSON.parse(t); } catch (e) { return null; } }
+  function jparse(t) { try { return clean(JSON.parse(t)); } catch (e) { return null; } }
+  /* Students write their own Firestore documents, so nothing in them can be trusted: a "number" may be
+     a string of HTML. Every string and key is made harmless BEFORE any of it reaches innerHTML here. */
+  function cleanStr(s) { return s.replace(/</g, '‹').replace(/>/g, '›').replace(/"/g, '”'); }
+  function clean(v) {
+    if (typeof v === 'string') return cleanStr(v);
+    if (Array.isArray(v)) return v.map(clean);
+    if (v && typeof v === 'object') { var o = {}; Object.keys(v).forEach(function (k) { if (k !== '__proto__') o[cleanStr(k)] = clean(v[k]); }); return o; }
+    return v;
+  }
+  /* sync.js keeps a whole attempt as JSON text in data.json: leave that text alone, jparse() cleans what comes out of it. */
+  function cleanDoc(d) {
+    var x = clean(d.data || {});
+    if (d.data && typeof d.data.json === 'string') x.json = d.data.json;
+    return { id: cleanStr(String(d.id)), data: x };
+  }
   function bar(label, c, t) {
     var p = t ? Math.round(c / t * 100) : 0;
     return '<div class="dbar ' + (p >= 80 ? '' : p >= 50 ? 'is-mid' : 'is-bad') + '"><span>' + U.esc(label) + '</span><span class="meter"><i style="width:' + p + '%"></i></span><b>' + c + '/' + t + '</b></div>';
@@ -304,6 +333,7 @@ Views.admin = function (root, params) {
     function renderStudents() {
       root.innerHTML = '<div class="admin">' + head() + '<div data-st class="loading"><div class="spinner"></div>Loading students…</div></div>';
       global.Auth.listStudents().then(function (list) {
+        list = list.map(clean);
         list.forEach(function (x) { x._last = x.lastActive || x.lastSeen || 0; });
         list.sort(function (p, q) { return q._last - p._last; });
         stList = list;
@@ -325,8 +355,8 @@ Views.admin = function (root, params) {
 
     function renderStatus() {
       root.innerHTML = '<div class="admin">' + head() + '<div class="grid-cards" data-status></div>' +
-        '<div class="card" style="margin-top:14px;max-width:640px"><h3>GitHub publishing (optional)</h3><p class="small muted">Only if the GitHub account is active again. Use a fine-grained token limited to <code>' + U.esc((CFG.github || {}).owner + '/' + (CFG.github || {}).repo) + '</code> with Contents: Read and write. It is stored only in this browser. Files are pushed one at a time, slowly.</p>' +
-        '<label class="field"><span>Token</span><input type="password" data-gh value="' + U.esc(U.lsGet(GH_KEY, '') ? '••••••••' : '') + '" placeholder="github_pat_…"></label>' +
+        '<div class="card" style="margin-top:14px;max-width:640px"><h3>GitHub publishing (optional)</h3><p class="small muted">Only if the GitHub account is active again. Use a fine-grained token limited to <code>' + U.esc((CFG.github || {}).owner + '/' + (CFG.github || {}).repo) + '</code> with Contents: Read and write. It is kept only in this tab and forgotten when you close it. Files are pushed one at a time, slowly.</p>' +
+        '<label class="field"><span>Token</span><input type="password" data-gh value="' + U.esc(ghToken.get() ? '••••••••' : '') + '" placeholder="github_pat_…"></label>' +
         '<button type="button" class="btn btn-sm btn-primary" data-gh-save>Save token</button> <button type="button" class="btn btn-sm btn-ghost" data-gh-clear>Sign out (remove token)</button></div></div>';
       var box = root.querySelector('[data-status]');
       function card(title, ok, text) { return '<div class="ecard"><h4>' + U.esc(title) + '</h4><span class="pill ' + (ok === true ? 'is-good' : ok === false ? 'is-bad' : 'is-mid') + '">' + (ok === true ? 'OK' : ok === false ? 'Problem' : 'Not set') + '</span><p class="small">' + text + '</p></div>'; }
@@ -358,7 +388,7 @@ Views.admin = function (root, params) {
         var who = stList.filter(function (x) { return x.uid === uid; })[0] || { uid: uid };
         det.innerHTML = '<div class="loading"><div class="spinner"></div>Loading progress…</div>';
         global.Auth.listStudentActivity(uid).then(function (docs) {
-          det.innerHTML = studentDetail(who, docs);
+          det.innerHTML = studentDetail(who, docs.map(cleanDoc));
           if (det.scrollIntoView) det.scrollIntoView({ behavior: 'smooth', block: 'start' });
         }).catch(function (er) { det.innerHTML = '<p class="ed-status is-bad">' + U.esc(er.message || er) + '</p>'; });
         return;
@@ -369,8 +399,8 @@ Views.admin = function (root, params) {
         return;
       }
       if (e.target.closest('[data-st-refresh]')) { renderStudents(); return; }
-      if (e.target.closest('[data-gh-save]')) { var v = root.querySelector('[data-gh]').value.trim(); if (v && v.indexOf('•') < 0) { U.lsSet(GH_KEY, v); U.toast('Token saved in this browser.', 'ok'); } return; }
-      if (e.target.closest('[data-gh-clear]')) { U.lsDel(GH_KEY); U.toast('Token removed. Drafts are kept.'); render(); }
+      if (e.target.closest('[data-gh-save]')) { var v = root.querySelector('[data-gh]').value.trim(); if (v && v.indexOf('•') < 0) { ghToken.set(v); U.toast('Token saved until you close this tab.', 'ok'); } return; }
+      if (e.target.closest('[data-gh-clear]')) { ghToken.del(); U.toast('Token removed. Drafts are kept.'); render(); }
     };
 
     root.oninput = function (e) {
@@ -384,7 +414,7 @@ Views.admin = function (root, params) {
         fetchManifest().then(function (list) {
           var next = list.filter(function (m) { return m.file !== file; });
           var text = manifestText(next);
-          if (U.lsGet(GH_KEY, '')) {
+          if (ghToken.get()) {
             return gh('tests/manifest.js').then(function (cur) {
               return gh('tests/manifest.js', { method: 'PUT', body: { message: 'Unpublish ' + file, content: U.bytesToB64(new TextEncoder().encode(text)), sha: cur.sha, branch: (CFG.github || {}).branch || 'main' } });
             }).then(function () { return sleep(1500); }).then(function () { return gh('tests/' + file); }).then(function (cur) {
@@ -451,7 +481,7 @@ Views.admin = function (root, params) {
         '<button type="button" class="btn btn-sm btn-ghost" data-latex>Paste LaTeX</button>' +
         '<span style="flex:1"></span><button type="button" class="btn btn-sm btn-ghost" data-save>Save draft</button>' +
         '<button type="button" class="btn btn-sm btn-dark" data-export>' + U.icon('download') + 'Export .zip</button>' +
-        (U.lsGet(GH_KEY, '') ? '<button type="button" class="btn btn-sm btn-primary" data-publish>Publish to GitHub</button>' : '') + '</div>' +
+        (ghToken.get() ? '<button type="button" class="btn btn-sm btn-primary" data-publish>Publish to GitHub</button>' : '') + '</div>' +
         '<input type="file" accept="image/*" data-imgfile hidden multiple>' +
         '<div class="ed"><div><textarea class="ed-src" data-src spellcheck="false">' + U.esc(draft.source) + '</textarea><div class="ed-imgs" data-imgs></div></div>' +
         '<div><div data-status></div><div class="ed-preview" data-preview></div></div></div></div>';

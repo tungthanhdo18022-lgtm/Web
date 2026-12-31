@@ -281,3 +281,8 @@ mark.hl[data-c="3"] { background: #FADCE8; }
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='460' height='320'%3E%3Ctext x='150' y='175' transform='rotate(-28 230 160)' font-family='Arial,sans-serif' font-size='24' font-weight='700' fill='%233B2C22'%3Etunn.sat%3C/text%3E%3C/svg%3E");
 }
 .ex-left p { text-align: left; }
+
+/* Per-account watermark over Premium questions (premium.js watermarkHtml). Clicks and text selection pass through. */
+.pr-wm { position: absolute; inset: 0; z-index: 2; overflow: hidden; pointer-events: none; user-select: none; -webkit-user-select: none; opacity: .1; display: flex; flex-wrap: wrap; align-content: flex-start; gap: 74px 46px; padding: 26px 10px; font: 600 12px/1 system-ui, sans-serif; color: #000; }
+.pr-wm span { transform: rotate(-18deg); white-space: nowrap; }
+.rev-item:has(> .pr-wm) { position: relative; }
