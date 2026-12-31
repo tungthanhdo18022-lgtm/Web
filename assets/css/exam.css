@@ -283,6 +283,6 @@ mark.hl[data-c="3"] { background: #FADCE8; }
 .ex-left p { text-align: left; }
 
 /* Per-account watermark over Premium questions (premium.js watermarkHtml). Clicks and text selection pass through. */
-.pr-wm { position: absolute; inset: 0; z-index: 2; overflow: hidden; pointer-events: none; user-select: none; -webkit-user-select: none; opacity: .1; display: flex; flex-wrap: wrap; align-content: flex-start; gap: 74px 46px; padding: 26px 10px; font: 600 12px/1 system-ui, sans-serif; color: #000; }
+.pr-wm { position: absolute; inset: 0; z-index: 2; overflow: hidden; pointer-events: none; user-select: none; -webkit-user-select: none; opacity: .1; display: flex; flex-wrap: wrap; align-content: flex-start; gap: 210px 260px; padding: 60px 40px; font: 600 12px/1 system-ui, sans-serif; color: #000; }
 .pr-wm span { transform: rotate(-18deg); white-space: nowrap; }
 .rev-item:has(> .pr-wm) { position: relative; }

@@ -709,15 +709,14 @@
       }).then(function () { if (poll) clearInterval(poll); });
     },
 
-    /* Watermark over Premium questions: the signed-in email + account id + time, tiled and faint.
+    /* Watermark over Premium questions: the signed-in email name (before the @), tiled and faint.
        It cannot stop a screenshot, but a leaked one says whose account it came from. */
     watermarkHtml: function () {
       var u = global.Auth && global.Auth.user();
       if (!u) return '';
-      var t = new Date(), two = function (n) { return (n < 10 ? '0' : '') + n; };
-      var line = U.esc((u.email || u.name || '') + ' · ' + String(u.uid).slice(0, 8) + ' · ' + t.getFullYear() + '-' + two(t.getMonth() + 1) + '-' + two(t.getDate()) + ' ' + two(t.getHours()) + ':' + two(t.getMinutes()));
+      var line = U.esc(String(u.email || u.name || '').split('@')[0]);
       var h = '';
-      for (var i = 0; i < 40; i++) h += '<span>' + line + '</span>';
+      for (var i = 0; i < 90; i++) h += '<span>' + line + '</span>';
       return '<div class="pr-wm" aria-hidden="true">' + h + '</div>';
     },
 
